@@ -2,7 +2,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-free-hosting/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-23-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-24-orange.svg)]()
 
 
 > Free hosting for your side projects. Curated, simple, and free to use - one line per entry.
@@ -30,7 +30,7 @@ Every beginner developer asks "where can I host this for free?" - and bookmarks 
 | [Cloudflare Pages](https://pages.cloudflare.com/) | Fast static hosting on a global network |
 | [GitHub Pages](https://pages.github.com/) | Host static sites from GitHub |
 | [Firebase Hosting](https://firebase.google.com/products/hosting) | Fast static hosting, free tier |
-
+| [Flipsite](https://flipsite.io) | Publish a static site free at yourname.flipsite.site with HTTPS, free forever plan and no card needed |
 
 ## Backend and APIs
 | Tool | What it does |
