@@ -2,7 +2,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-free-hosting/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-27-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-29-orange.svg)]()
 
 
 > Free hosting for your side projects. Curated, simple, and free to use - one line per entry.
@@ -48,6 +48,8 @@ Every beginner developer asks "where can I host this for free?" - and bookmarks 
 | [Reverhost](https://reverhost.com/products/app-hosting) | Always-on app hosting from a Dockerfile with Postgres and storage included, free plan with no card and no expiry |
 | [Vertal](https://vertal.app/) | Deploy a GitHub repo to a public URL, free plan with 3 projects and US$0.50 usage a month, no card |
 | [SnapDeploy](https://snapdeploy.dev/pricing) | Deploy up to 4 small containers free with 100 running hours a month, no card needed and nothing expires |
+| [Voroa](https://getvoroa.com/) | Deploy full-stack apps from GitHub in Mumbai, free tier with 750 instance hours a month and no card |
+| [Deplexo](https://deplexo.com/) | Deploy an app from Git, GitLab or Bitbucket to an always-on container, free plan for one app and no card |
 
 ## Databases
 | Tool | What it does |
