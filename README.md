@@ -2,7 +2,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-free-hosting/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-29-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-30-orange.svg)]()
 
 
 > Free hosting for your side projects. Curated, simple, and free to use - one line per entry.
@@ -50,6 +50,7 @@ Every beginner developer asks "where can I host this for free?" - and bookmarks 
 | [SnapDeploy](https://snapdeploy.dev/pricing) | Deploy up to 4 small containers free with 100 running hours a month, no card needed and nothing expires |
 | [Voroa](https://getvoroa.com/) | Deploy full-stack apps from GitHub in Mumbai, free tier with 750 instance hours a month and no card |
 | [Deplexo](https://deplexo.com/) | Deploy an app from Git, GitLab or Bitbucket to an always-on container, free plan for one app and no card |
+| [Back4app Containers](https://www.back4app.com/pricing/container-as-a-service) | Deploy a Docker container from GitHub on a free plan with 0.25 CPU, 256 MB RAM and 100 GB transfer, no card required |
 
 ## Databases
 | Tool | What it does |
