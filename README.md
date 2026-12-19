@@ -1,27 +1,25 @@
-# awesome-free-hosting ☁️
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-free-hosting/pulls)
-[![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-32-orange.svg)]()
+# ☁️ Awesome Free Hosting
 
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-free-hosting/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-free-hosting/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-32-blue.svg)](https://github.com/amardeeplakshkar/awesome-free-hosting)
 
-> Free hosting for your side projects. Curated, simple, and free to use - one line per entry.
-
+A curated list of 32 free hosting services for your side projects - free frontend, backend, database and cloud hosting with a permanent free tier and no credit card required. Every entry is verified before listing.
 
 ## Why This List
-Every beginner developer asks "where can I host this for free?" - and bookmarks the answer. Direct follow-on from the free LLM APIs audience: same people, simpler list.
 
+Every beginner developer asks "where can I host this for free?" - and bookmarks the answer. This list keeps it simple: 32 free hosting services, covering frontend hosting, backends and APIs, databases, and cloud and VPS, all with a permanent free tier and no credit card to start. Trial-only hosting does not fit this list. Each entry is one line: name, what it does, and link.
 
 ## Contents
-- [Frontend](#frontend)
-- [Backend and APIs](#backend-and-apis)
-- [Databases](#databases)
-- [Cloud / VPS](#cloud--vps)
+
+- [Frontend (8)](#frontend)
+- [Backend and APIs (17)](#backend-and-apis)
+- [Databases (6)](#databases)
+- [Cloud / VPS (1)](#cloud--vps)
+- [Related Lists](#related-lists)
 - [Contributing](#contributing)
 - [License](#license)
 
-
 ## Frontend
+
 | Tool | What it does |
 | --- | --- |
 | [Vercel](https://vercel.com/) | Deploy frontend sites in minutes |
@@ -34,6 +32,7 @@ Every beginner developer asks "where can I host this for free?" - and bookmarks 
 | [Hugging Face Spaces](https://huggingface.co/spaces) | Free static site hosting, plus up to 2 Gradio AI demos on shared GPU, no card |
 
 ## Backend and APIs
+
 | Tool | What it does |
 | --- | --- |
 | [Render](https://render.com/) | Web services with a free tier |
@@ -44,7 +43,7 @@ Every beginner developer asks "where can I host this for free?" - and bookmarks 
 | [Google Cloud Run](https://cloud.google.com/run) | Run containers serverlessly, free tier |
 | [Zeabur](https://zeabur.com/) | Deploy apps from GitHub easily |
 | [Appwrite](https://appwrite.io/) | Open-source backend, auth, database |
-| [Spacefast](https://spacefast.com/) | Publish AI-built sites and apps, free personal plan with no card | 
+| [Spacefast](https://spacefast.com/) | Publish AI-built sites and apps, free personal plan with no card |
 | [Cloady](https://cloady.com/docs/free-tier) | App and database hosting with a free workspace (0.5 vCPU, 1 GB RAM, 5 GB SSD), no card required and no end date |
 | [Reverhost](https://reverhost.com/products/app-hosting) | Always-on app hosting from a Dockerfile with Postgres and storage included, free plan with no card and no expiry |
 | [Vertal](https://vertal.app/) | Deploy a GitHub repo to a public URL, free plan with 3 projects and US$0.50 usage a month, no card |
@@ -55,6 +54,7 @@ Every beginner developer asks "where can I host this for free?" - and bookmarks 
 | [Stackap Cloud](https://www.stackap.com/cloud/) | Host an app with Postgres, storage and custom domains from one account - free plan with 512 MB RAM and 500 MB database, no card and no time limit |
 
 ## Databases
+
 | Tool | What it does |
 | --- | --- |
 | [Supabase](https://supabase.com/) | Postgres, auth and storage, free to start |
@@ -64,17 +64,29 @@ Every beginner developer asks "where can I host this for free?" - and bookmarks 
 | [Turso](https://turso.tech/) | Free edge SQLite databases |
 | [Cloudflare D1](https://developers.cloudflare.com/d1/) | Serverless SQLite on Cloudflare |
 
-
 ## Cloud / VPS
+
 | Tool | What it does |
 | --- | --- |
 | [Oracle Cloud](https://www.oracle.com/cloud/free/) | Always Free VMs and databases |
 
+## Related Lists
+
+- [Awesome Free Dev Tools](https://github.com/amardeeplakshkar/awesome-free-dev-tools) - free developer tools
+- [Awesome Free LLM APIs](https://github.com/amardeeplakshkar/awesome-free-llm-apis) - permanently free LLM APIs
+- [Awesome No-Signup Tools](https://github.com/amardeeplakshkar/awesome-no-signup-tools) - free online tools with no account
+- [Awesome Free AI Tools](https://github.com/amardeeplakshkar/awesome-free-ai-tools) - free AI tools that are not chatbots
+- [Awesome GitHub Profile Tools](https://github.com/amardeeplakshkar/awesome-github-profile-tools) - tools to make a great GitHub profile
+- [Awesome Weekend Project Ideas](https://github.com/amardeeplakshkar/awesome-weekend-project-ideas) - project ideas you can finish this weekend
+- [Awesome Browser Extensions](https://github.com/amardeeplakshkar/awesome-browser-extensions) - useful Chrome and Firefox extensions
+- [Awesome Free Design Resources](https://github.com/amardeeplakshkar/awesome-free-design-resources) - free photos, icons, fonts and illustrations
+- [Awesome Remote Coding Agents](https://github.com/amardeeplakshkar/awesome-remote-coding-agents) - control coding agents from your phone
+- [Awesome Open-Source Alternatives](https://github.com/amardeeplakshkar/awesome-open-source-alternatives) - free alternatives to paid software
 
 ## Contributing
-See CONTRIBUTING.md. The short version: fork this repo, add your entry as one line in the right table, open a pull request. Rules: the service must have a permanent free tier, no credit card required to start. No trial-only hosting. One entry per service.
 
+Contributions are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING.md) first: one clean line per entry, a real link that loads, and only hosting with a permanent free tier and no credit card to start. Trial-only hosting does not fit this list.
 
 ## License
-[CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)- public domain. Use freely, no attribution required.
 
+[CC0-1.0](LICENSE) - free to use, copy and share.
