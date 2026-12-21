@@ -10,8 +10,8 @@ Every beginner developer asks "where can I host this for free?" - and bookmarks 
 
 ## Contents
 
-- [Frontend (9)](#frontend)
-- [Backend and APIs (17)](#backend-and-apis)
+- [Frontend (10)](#frontend)
+- [Backend and APIs (16)](#backend-and-apis)
 - [Databases (6)](#databases)
 - [Cloud / VPS (1)](#cloud--vps)
 - [Related Lists](#related-lists)
@@ -31,6 +31,7 @@ Every beginner developer asks "where can I host this for free?" - and bookmarks 
 | [seenode](https://seenode.com/pricing) | Static sites and SPAs hosted free from Git on every account, no card needed |
 | [Hugging Face Spaces](https://huggingface.co/spaces) | Free static site hosting, plus up to 2 Gradio AI demos on shared GPU, no card |
 | [DropHTML](https://drophtml.page) | Publish a static site free with no signup and no card, upload an HTML file and get a live link |
+| [Railway Websites](https://blog.railway.com/p/railway-websites) | Free static hosting on Railway CDN with unmetered bandwidth and requests, no card needed |
 
 ## Backend and APIs
 
@@ -42,7 +43,6 @@ Every beginner developer asks "where can I host this for free?" - and bookmarks 
 | [Cloudflare Workers](https://workers.cloudflare.com/) | Serverless functions at the edge |
 | [Deno Deploy](https://deno.com/deploy) | Deploy JavaScript at the edge |
 | [Google Cloud Run](https://cloud.google.com/run) | Run containers serverlessly, free tier |
-| [Zeabur](https://zeabur.com/) | Deploy apps from GitHub easily |
 | [Appwrite](https://appwrite.io/) | Open-source backend, auth, database |
 | [Spacefast](https://spacefast.com/) | Publish AI-built sites and apps, free personal plan with no card |
 | [Cloady](https://cloady.com/docs/free-tier) | App and database hosting with a free workspace (0.5 vCPU, 1 GB RAM, 5 GB SSD), no card required and no end date |
