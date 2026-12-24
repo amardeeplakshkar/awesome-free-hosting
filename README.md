@@ -55,6 +55,7 @@ Every beginner developer asks "where can I host this for free?" - and bookmarks 
 | [Back4app Containers](https://www.back4app.com/pricing/container-as-a-service) | Deploy a Docker container from GitHub on a free plan with 0.25 CPU, 256 MB RAM and 100 GB transfer, no card required |
 | [Stackap Cloud](https://www.stackap.com/cloud/) | Host an app with Postgres, storage and custom domains from one account - free plan with 512 MB RAM and 500 MB database, no card and no time limit |
 | [Zinn Deploy](https://zinndeploy.com/) | Free hosting for AI-built apps, 1 app on any stack with Postgres that never expires, commercial use allowed |
+| [serv00](https://www.serv00.com/) | Free shared hosting with 3 GB SSD, SSH and PHP, Python and Node.js, no ads and no card |
 
 ## Databases
 
@@ -72,7 +73,6 @@ Every beginner developer asks "where can I host this for free?" - and bookmarks 
 | Tool | What it does |
 | --- | --- |
 | [Oracle Cloud](https://www.oracle.com/cloud/free/) | Always Free VMs and databases |
-| [serv00](https://www.serv00.com/) | Free shared hosting with 3 GB SSD, SSH and PHP, Python and Node.js, no ads and no card |
 
 ## Related Lists
 
