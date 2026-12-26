@@ -1,16 +1,16 @@
 # ☁️ Awesome Free Hosting
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-free-hosting/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-free-hosting/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-37-blue.svg)](https://github.com/amardeeplakshkar/awesome-free-hosting)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-free-hosting/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-free-hosting/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-38-blue.svg)](https://github.com/amardeeplakshkar/awesome-free-hosting)
 
-A curated list of 37 free hosting services for your side projects - free frontend, backend, database and cloud hosting with a permanent free tier and no credit card required. Every entry is verified before listing.
+A curated list of 38 free hosting services for your side projects - free frontend, backend, database and cloud hosting with a permanent free tier and no credit card required. Every entry is verified before listing.
 
 ## Why This List
 
-Every beginner developer asks "where can I host this for free?" - and bookmarks the answer. This list keeps it simple: 37 free hosting services, covering frontend hosting, backends and APIs, databases, and cloud and VPS, all with a permanent free tier and no credit card to start. Trial-only hosting does not fit this list. Each entry is one line: name, what it does, and link.
+Every beginner developer asks "where can I host this for free?" - and bookmarks the answer. This list keeps it simple: 38 free hosting services, covering frontend hosting, backends and APIs, databases, and cloud and VPS, all with a permanent free tier and no credit card to start. Trial-only hosting does not fit this list. Each entry is one line: name, what it does, and link.
 
 ## Contents
 
-- [Frontend (12)](#frontend)
+- [Frontend (13)](#frontend)
 - [Backend and APIs (18)](#backend-and-apis)
 - [Databases (6)](#databases)
 - [Cloud / VPS (1)](#cloud--vps)
@@ -34,6 +34,7 @@ Every beginner developer asks "where can I host this for free?" - and bookmarks 
 | [Railway Websites](https://blog.railway.com/p/railway-websites) | Free static hosting on Railway CDN with unmetered bandwidth and requests, no card needed |
 | [BitHut](https://bithut.app/) | Smart hosting with 1 static website permanently free, no card needed |
 | [Sobolak Hosting](https://sobolak.org) | Free hosting for websites, 1 site and 5 GB with HTTPS, upload files or a folder, no card needed. WordPress on paid plans |
+| [flypod](https://www.flypod.dev) | Publish a static site free with no sign-up, no card and no Git repo, 300 deploys a month and 250 MB storage |
 
 ## Backend and APIs
 
