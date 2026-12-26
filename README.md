@@ -33,6 +33,7 @@ Every beginner developer asks "where can I host this for free?" - and bookmarks 
 | [DropHTML](https://drophtml.page) | Publish a static site free with no signup and no card, upload an HTML file and get a live link |
 | [Railway Websites](https://blog.railway.com/p/railway-websites) | Free static hosting on Railway CDN with unmetered bandwidth and requests, no card needed |
 | [BitHut](https://bithut.app/) | Smart hosting with 1 static website permanently free, no card needed |
+| [Sobolak Hosting](https://sobolak.org) | Free hosting for plain HTML websites, 1 site and 5 GB with HTTPS, upload files or a folder, no card needed |
 
 ## Backend and APIs
 
