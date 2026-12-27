@@ -30,7 +30,7 @@ Every beginner developer asks "where can I host this for free?" - and bookmarks 
 | [Flipsite](https://flipsite.io) | Publish a static site free at yourname.flipsite.site with HTTPS, free forever plan and no card needed |
 | [seenode](https://seenode.com/pricing) | Static sites and SPAs hosted free from Git on every account, no card needed |
 | [Hugging Face Spaces](https://huggingface.co/spaces) | Free static site hosting, plus up to 2 Gradio AI demos on shared GPU, no card |
-| [PlankHot](https://plankhot.xyz/) | Free subdomain static hosting with GitHub login, 3 sites and 20 MB per site, HTTPS included, no card needed. Node.js and PHP hosting also available, paid plans in USDT |
+| [PlankHot](https://plankhot.xyz/) | Free subdomain static hosting with GitHub login, 3 sites and 20 MB per site, HTTPS included, no card needed |
 | [DropHTML](https://drophtml.page) | Publish a static site free with no signup and no card, upload an HTML file and get a live link |
 | [Railway Websites](https://blog.railway.com/p/railway-websites) | Free static hosting on Railway CDN with unmetered bandwidth and requests, no card needed |
 | [BitHut](https://bithut.app/) | Smart hosting with 1 static website permanently free, no card needed |
