@@ -1,17 +1,17 @@
 # ☁️ Awesome Free Hosting
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-free-hosting/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-free-hosting/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-40-blue.svg)](https://github.com/amardeeplakshkar/awesome-free-hosting)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-free-hosting/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-free-hosting/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-41-blue.svg)](https://github.com/amardeeplakshkar/awesome-free-hosting)
 
-A curated list of 40 free hosting services for your side projects - free frontend, backend, database and cloud hosting with a permanent free tier and no credit card required. Every entry is verified before listing.
+A curated list of 41 free hosting services for your side projects - free frontend, backend, database and cloud hosting with a permanent free tier and no credit card required. Every entry is verified before listing.
 
 ## Why This List
 
-Every beginner developer asks "where can I host this for free?" - and bookmarks the answer. This list keeps it simple: 40 free hosting services, covering frontend hosting, backends and APIs, databases, and cloud and VPS, all with a permanent free tier and no credit card to start. Trial-only hosting does not fit this list. Each entry is one line: name, what it does, and link.
+Every beginner developer asks "where can I host this for free?" - and bookmarks the answer. This list keeps it simple: 41 free hosting services, covering frontend hosting, backends and APIs, databases, and cloud and VPS, all with a permanent free tier and no credit card to start. Trial-only hosting does not fit this list. Each entry is one line: name, what it does, and link.
 
 ## Contents
 
 - [Frontend (14)](#frontend)
-- [Backend and APIs (19)](#backend-and-apis)
+- [Backend and APIs (20)](#backend-and-apis)
 - [Databases (6)](#databases)
 - [Cloud / VPS (1)](#cloud--vps)
 - [Related Lists](#related-lists)
@@ -60,7 +60,7 @@ Every beginner developer asks "where can I host this for free?" - and bookmarks 
 | [Zinn Deploy](https://zinndeploy.com/) | Free hosting for AI-built apps, 1 app on any stack with Postgres that never expires, commercial use allowed |
 | [serv00](https://www.serv00.com/) | Free shared hosting with 3 GB SSD, SSH and PHP, Python and Node.js, no ads and no card |
 | [Gregale](https://gregale.dev/) | Host 1 app with 256 MB RAM and 20 GB-RAM-hours a month, free plan with no card that stops at quota instead of billing |
-| [Bothosting](https://bothosting.dev/) | Managed hosting for bots, static sites, Node.js, Python, and Docker from GitHub (public/private repos) with custom HTTPS domains — free Spark tier (1 deploy, 256 MB RAM, 512 MB disk), no card, 7-day login check-in |
+| [Bothosting](https://bothosting.dev/) | Managed hosting for bots, static sites, Node.js, Python, and Docker from GitHub (public/private repos) with custom HTTPS domains - free Spark tier (1 deploy, 256 MB RAM, 512 MB disk), no card, 7-day login check-in |
 
 ## Databases
 
