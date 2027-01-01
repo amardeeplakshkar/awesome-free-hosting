@@ -62,6 +62,7 @@ Every beginner developer asks "where can I host this for free?" - and bookmarks 
 | [Gregale](https://gregale.dev/) | Host 1 app with 256 MB RAM and 20 GB-RAM-hours a month, free plan with no card that stops at quota instead of billing |
 | [Bothosting](https://bothosting.dev/) | Managed hosting for bots, static sites, Node.js, Python, and Docker from GitHub (public/private repos) with custom HTTPS domains - free Spark tier (1 deploy, 256 MB RAM, 512 MB disk), no card, 7-day login check-in |
 | [ACLClouds](https://aclclouds.com/en/bots) | Discord and Telegram bot hosting for Node.js or Python, free plan with 1 bot, 315 MB RAM and 715 MB disk, no sleep and no card, renewed by hand every 4 days |
+| [Beep](https://usebeep.dev/pricing) | Deploy web services from Git on a free plan with 200 compute hours a month and 512 MB RAM, no card, apps sleep when idle |
 
 ## Databases
 
