@@ -2,16 +2,16 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-free-hosting/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-free-hosting/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-43-blue.svg)](https://github.com/amardeeplakshkar/awesome-free-hosting)
 
-A curated list of 43 free hosting services for your side projects - free frontend, backend, database and cloud hosting with a permanent free tier and no credit card required. Every entry is verified before listing.
+A curated list of 44 free hosting services for your side projects - free frontend, backend, database and cloud hosting with a permanent free tier and no credit card required. Every entry is verified before listing.
 
 ## Why This List
 
-Every beginner developer asks "where can I host this for free?" - and bookmarks the answer. This list keeps it simple: 43 free hosting services, covering frontend hosting, backends and APIs, databases, and cloud and VPS, all with a permanent free tier and no credit card to start. Trial-only hosting does not fit this list. Each entry is one line: name, what it does, and link.
+Every beginner developer asks "where can I host this for free?" - and bookmarks the answer. This list keeps it simple: 44 free hosting services, covering frontend hosting, backends and APIs, databases, and cloud and VPS, all with a permanent free tier and no credit card to start. Trial-only hosting does not fit this list. Each entry is one line: name, what it does, and link.
 
 ## Contents
 
 - [Frontend (14)](#frontend)
-- [Backend and APIs (22)](#backend-and-apis)
+- [Backend and APIs (23)](#backend-and-apis)
 - [Databases (6)](#databases)
 - [Cloud / VPS (1)](#cloud--vps)
 - [Related Lists](#related-lists)
@@ -63,6 +63,7 @@ Every beginner developer asks "where can I host this for free?" - and bookmarks 
 | [Bothosting](https://bothosting.dev/) | Managed hosting for bots, static sites, Node.js, Python, and Docker from GitHub (public/private repos) with custom HTTPS domains - free Spark tier (1 deploy, 256 MB RAM, 512 MB disk), no card, 7-day login check-in |
 | [ACLClouds](https://aclclouds.com/en/bots) | Discord and Telegram bot hosting for Node.js or Python, free plan with 1 bot, 315 MB RAM and 715 MB disk, no sleep and no card, renewed by hand every 4 days |
 | [Beep](https://usebeep.dev/pricing) | Deploy web services from Git on a free plan with 200 compute hours a month and 512 MB RAM, no card, apps sleep when idle |
+| [deployinn](https://deployinn.com/) | Deploy AI-built apps, APIs, bots and Postgres from your AI chat in one tap, free plan with 3 projects and $5 usage a month, no card |
 
 ## Databases
 
