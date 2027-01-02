@@ -83,16 +83,16 @@ Every beginner developer asks "where can I host this for free?" - and bookmarks 
 
 ## Related Lists
 
-- [Awesome Free Dev Tools](https://github.com/amardeeplakshkar/awesome-free-dev-tools) - free developer tools
-- [Awesome Free LLM APIs](https://github.com/amardeeplakshkar/awesome-free-llm-apis) - permanently free LLM APIs
-- [Awesome No-Signup Tools](https://github.com/amardeeplakshkar/awesome-no-signup-tools) - free online tools with no account
-- [Awesome Free AI Tools](https://github.com/amardeeplakshkar/awesome-free-ai-tools) - free AI tools that are not chatbots
-- [Awesome GitHub Profile Tools](https://github.com/amardeeplakshkar/awesome-github-profile-tools) - tools to make a great GitHub profile
-- [Awesome Weekend Project Ideas](https://github.com/amardeeplakshkar/awesome-weekend-project-ideas) - project ideas you can finish this weekend
-- [Awesome Browser Extensions](https://github.com/amardeeplakshkar/awesome-browser-extensions) - useful Chrome and Firefox extensions
-- [Awesome Free Design Resources](https://github.com/amardeeplakshkar/awesome-free-design-resources) - free photos, icons, fonts and illustrations
-- [Awesome Remote Coding Agents](https://github.com/amardeeplakshkar/awesome-remote-coding-agents) - control coding agents from your phone
-- [Awesome Open-Source Alternatives](https://github.com/amardeeplakshkar/awesome-open-source-alternatives) - free alternatives to paid software
+- [Awesome Free Dev Tools](https://github.com/amardeeplakshkar/awesome-free-dev-tools) - 105 free developer tools
+- [Awesome Free LLM APIs](https://github.com/amardeeplakshkar/awesome-free-llm-apis) - 65 permanently free LLM APIs
+- [Awesome No-Signup Tools](https://github.com/amardeeplakshkar/awesome-no-signup-tools) - 228 free online tools with no sign-up
+- [Awesome Free AI Tools](https://github.com/amardeeplakshkar/awesome-free-ai-tools) - 82 free AI tools
+- [Awesome GitHub Profile Tools](https://github.com/amardeeplakshkar/awesome-github-profile-tools) - 48 GitHub profile tools
+- [Awesome Weekend Project Ideas](https://github.com/amardeeplakshkar/awesome-weekend-project-ideas) - 50 weekend project ideas
+- [Awesome Browser Extensions](https://github.com/amardeeplakshkar/awesome-browser-extensions) - 67 browser extensions
+- [Awesome Free Design Resources](https://github.com/amardeeplakshkar/awesome-free-design-resources) - 51 free design resources
+- [Awesome Remote Coding Agents](https://github.com/amardeeplakshkar/awesome-remote-coding-agents) - 68 tools to control coding agents from your phone
+- [Awesome Open-Source Alternatives](https://github.com/amardeeplakshkar/awesome-open-source-alternatives) - 58 open-source alternatives to paid software
 
 ## Contributing
 
